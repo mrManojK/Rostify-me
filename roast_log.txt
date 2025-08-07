@@ -1,0 +1,17 @@
+2025-08-06 10:25:32.979098 | Roast | Input: bening lazy | Output: You're less functional than a broken API. 🧩
+2025-08-06 10:33:52.771943 | Roast | Input: lazy | Output: You're like a broken loop — repeating your failures. 🔁
+2025-08-06 10:34:02.588740 | Roast | Input: lazy | Output: You loop through pain like it’s your job. 🔁😭
+2025-08-06 10:34:25.026308 | Roast | Input: being lazy | Output: You're the unhandled exception in everyone’s day. 🚫
+2025-08-06 10:34:57.578874 | Roast | Input: fat | Output: You're not rock bottom. You're bedrock. 🪨
+2025-08-06 10:37:32.654293 | Roast | Input: fat | Output: Did you just Ctrl + Z your personality? 🧍
+2025-08-06 10:38:54.589068 | Roast | Input: shy | Output: You're coding like nobody's watching — and it shows. 🎉
+2025-08-06 10:39:55.350175 | Roast | Input: clumsy | Output: You're glowing like a bug near a zapper. 💡⚡
+2025-08-06 10:41:01.164252 | Roast | Input: pale | Output: You're smoother than an import from pandas. 🐼
+2025-08-06 10:41:27.740572 | Roast | Input: thin | Output: You're smoother than an import from pandas. 🐼
+2025-08-06 10:41:44.264837 | Roast | Input: thin | Output: You said: *thin*... and still thought you’d escape a roast? 😏
+2025-08-06 10:42:55.010272 | Roast | Input: heart broken | Output: You're neutral — the Switzerland of personality. 🇨🇭
+2025-08-06 10:43:08.525342 | Roast | Input: heart broken | Output: You said: *heart broken*... and still thought you’d escape a roast? 😏
+2025-08-06 10:43:22.316230 | Roast | Input: heart broken | Output: You're the human equivalent of beige. 🎨
+2025-08-06 10:43:40.342885 | Compliment | Input: heart broken | Output: You're stronger than your worst bug. 🐞
+2025-08-06 10:44:42.026289 | Compliment | Input: Why is AI so weird | Output: You're healing like a recovery mode champion. 🧬
+2025-08-06 10:44:58.377317 | Compliment | Input: Why is AI so weird | Output: Bad days pass — your light doesn’t. 🌅
